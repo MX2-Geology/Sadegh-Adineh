@@ -77,6 +77,41 @@ With the input files listed in `data/CHECKSUMS.sha256`, a full rerun reproduces 
 
 The seed and completeness sensitivity runs and the synthetic ETAS benchmark take several hours more and are optional; their results are already in `audit/`. How to rerun them is described in `audit/README.md` and at the end of `run_all.sh`.
 
+## Revision analyses (2026)
+
+These scripts reproduce the extra analyses added during the major revision. They read the original pipeline outputs in `out/` and write new tables to `out/revision_tables/` and revised figures to `out/revision_figs/`. Run them from the repository root after `bash run_all.sh` (or with the original `out/` files already in place). Derived event catalogues that are not redistributed must be present, as for the main pipeline.
+
+| Script | Reviewer analysis |
+|---|---|
+| `code/revision/rev_r1_1_thinning.py` | Random-thinning controls matched to ETAS retention counts, with sensitivity to minimum cluster size and MinPts |
+| `code/revision/rev_r1_2_stability_corr.py` | Stability covariates (size, density, nearest-zone distance, merge and split rates) and partial correlations with triggered fraction |
+| `code/revision/rev_r1_3_synth_hom_ker.py` | Paired homogeneous (`hom`) versus kernel (`ker`) ETAS refits on the same synthetic catalogues |
+| `code/revision/rev_r1_4_validation.py` | Harmonised cross-period validation (common ZBZ, common ETAS at Mc 3.5, and a single-agency AFAD time split) |
+| `code/revision/rev_r1_m2_spatial_gnss.py` | Spatial GNSS permutation tests (rotation–translation and 50 km blocks) |
+| `code/revision/rev_r2_geol_constructive.py` | GCMT, GNSS and GEM fault summaries for the constructive zones |
+| `code/revision/rev_r2_oracle_and_duration.py` | Consistent oracle support criterion on the 36 synthetic catalogues, and catalogue-duration sensitivity (T = 10, 20, 40 yr) |
+| `code/revision/rev_r2_duration_fast.py` | Faster duration-sensitivity run; needs `libnnzbz.so` (`NNZBZ_LIB`, or the library next to the script). Prefer `rev_r2_oracle_and_duration.py` if the library is not available |
+| `code/revision/rev_r2_duration_scaled.py` | Duration sensitivity with rate-scaled versus fixed MinPts |
+| `code/revision/rev_fig02.py` | Revised Fig. 2 with legends that distinguish clustered events from noise |
+| `code/revision/rev_figs_part1.py` | Revised Fig. 2, Fig. S3 (thinning controls) and Fig. S4 (stability covariates) |
+| `code/revision/rev_fig08_and_figS5.py` | Revised Fig. 8 (consistent oracle) and Fig. S5 (hom versus ker bias and duration sensitivity) |
+
+```bash
+python code/revision/rev_r1_1_thinning.py
+python code/revision/rev_r1_2_stability_corr.py
+python code/revision/rev_r1_3_synth_hom_ker.py H0 1 1     # one synthetic catalogue; repeat for the other jobs
+python code/revision/rev_r1_4_validation.py
+python code/revision/rev_r1_m2_spatial_gnss.py
+python code/revision/rev_r2_geol_constructive.py
+python code/revision/rev_r2_oracle_and_duration.py
+python code/revision/rev_r2_duration_scaled.py
+python code/revision/rev_fig02.py
+python code/revision/rev_figs_part1.py
+python code/revision/rev_fig08_and_figS5.py
+```
+
+`rev_r1_3_synth_hom_ker.py` writes one JSON file per catalogue under `out/revision_tables/r1_3_hom_ker/`. The summary tables `R1_3_hom_ker_runs.csv` and `R1_3_hom_ker_summary.csv` supplied in `out/revision_tables/` were aggregated from those runs. The stored revision tables can be inspected without rerunning; the commands above are listed as optional steps at the end of `run_all.sh`.
+
 `30_check_numbers.py` compares the numbers with the text of the paper (`doc/manuscript.md`, `doc/highlights.md`, `doc/supplement.md`). The text is not part of this repository while the paper is under review; the log of the check run for the submitted version is in `logs/30_check_numbers.log` (134 passed, 0 failed).
 
 ## Repository map
@@ -84,13 +119,16 @@ The seed and completeness sensitivity runs and the synthetic ETAS benchmark take
 | Path | Contents |
 |---|---|
 | `code/` | Pipeline scripts (numbered in run order), shared modules (`common.py`, `clustering.py`, `decluster.py`, `rough_dbscan.py`, `wa3.py`, `figbase.py`), figure scripts, numbers check, download scripts (`get_inputs.py`, `get_external.sh`, `dl.sh`, `dl2.sh`) |
+| `code/revision/` | Scripts for the 2026 major-revision analyses (see Revision analyses) |
 | `code/tests/` | Unit tests (ε rule, Mc (MAXC, MBS) and b estimation, pruning, declustering, DBSCAN/HDBSCAN, Rough-DBSCAN, grid comparison, projection) |
 | `configs/run_config.json` | All parameters and command lines of the runs (documentation only; the values are set in the code) |
 | `run_all.sh` | Runs the full pipeline |
 | `data/` | USGS ComCat files (public domain) and `CHECKSUMS.sha256` for the input files that are not redistributed; the other inputs are placed here by the user (see Obtaining the input data) |
 | `out/data/` | ETAS background probabilities per AFAD event ID (`*_Pbg.csv`) and the 20 stochastic realisations (`*_realisations.npy`), ensemble cell memberships, GNSS strain-rate grid. The derived event catalogues are not included (they repeat the third-party records); `run_all.sh` rebuilds them in `out/data/` |
 | `out/tables/` | All tables quoted in the paper: `T_*` main text, `S_*` supplement (CSV and JSON) |
+| `out/revision_tables/` | Tables from the 2026 revision analyses (`R1_*`, `R2_*`) |
 | `out/figs/` | Figures 1–7 and S1–S2 as drawn by the code (JPG, 400 dpi). In the paper, Figs 2, 5, S1 and S2 carry small label or colour edits made on the image; the plotted data are the same |
+| `out/revision_figs/` | Revised figures drawn by `code/revision/` (Fig. 2, Fig. 8, Fig. S3–S5) |
 | `logs/` | Logs of the runs behind the paper |
 | `audit/runs/` | Seed (1–3) and completeness (Mc 2.5, 3.5) sensitivity runs; `audit/patches/` holds the small code changes they use |
 | `audit/bench/` | Synthetic ETAS benchmark (36 catalogues), its tables and Fig. 8 |

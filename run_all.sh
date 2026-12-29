@@ -31,3 +31,15 @@ if [ -f ../doc/manuscript.md ]; then $P 30_check_numbers.py > ../logs/30_check_n
 # Optional (several hours; results are already in audit/):
 #   for r in seed1 seed2 seed3 Mc25 Mc35; do bash ../audit/runs/run_variant.sh $r; done && $P 19_sensitivity.py
 #   cd ../audit/bench && xargs -P 6 -L 1 sh -c '$0 bench.py $1 $2 $3' $P < jobs.txt && $P aggregate.py && $P summarise.py && $P fig_benchmark.py
+#
+# Optional revision analyses (2026; results already in out/revision_tables/):
+#   $P revision/rev_r1_1_thinning.py
+#   $P revision/rev_r1_2_stability_corr.py
+#   $P revision/rev_r1_4_validation.py
+#   $P revision/rev_r1_m2_spatial_gnss.py
+#   $P revision/rev_r2_geol_constructive.py
+#   $P revision/rev_r2_oracle_and_duration.py
+#   $P revision/rev_r2_duration_scaled.py
+#   $P revision/rev_fig02.py && $P revision/rev_figs_part1.py && $P revision/rev_fig08_and_figS5.py
+#   # rev_r1_3_synth_hom_ker.py SCEN E REP  (one synthetic catalogue per call)
+#   # rev_r2_duration_fast.py needs libnnzbz.so; otherwise use rev_r2_oracle_and_duration.py

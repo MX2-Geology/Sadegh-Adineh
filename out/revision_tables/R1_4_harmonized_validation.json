@@ -1,0 +1,1102 @@
+{
+ "common_ZBZ": {
+  "ZBZ_M3.0_all": {
+   "n_A": 5406,
+   "n_bg_A": 1663,
+   "n_B": 13947,
+   "n_bg_B": 7681,
+   "mcs_used": 25,
+   "msB_matched": 23,
+   "n_zones_A": 8,
+   "n_zones_B_same": 2,
+   "n_zones_B_match": 20,
+   "ref_wDB15_vs_B": [
+    {
+     "ref": "hom30_wDB15_Denizli",
+     "lon": 29.27,
+     "lat": 37.91,
+     "J_B_same_ms5": 0.017,
+     "J_B_matched_ms": 0.315
+    },
+    {
+     "ref": "hom30_wDB15_SE-Aegean",
+     "lon": 27.58,
+     "lat": 36.79,
+     "J_B_same_ms5": 0.075,
+     "J_B_matched_ms": 0.316
+    },
+    {
+     "ref": "hom30_wDB15_Marmara-W",
+     "lon": 27.93,
+     "lat": 40.72,
+     "J_B_same_ms5": 0.021,
+     "J_B_matched_ms": 0.367
+    },
+    {
+     "ref": "ker30_wDB15_SE-Aegean",
+     "lon": 27.59,
+     "lat": 36.79,
+     "J_B_same_ms5": 0.075,
+     "J_B_matched_ms": 0.316
+    },
+    {
+     "ref": "ker30_wDB15_Marmara-W",
+     "lon": 27.93,
+     "lat": 40.72,
+     "J_B_same_ms5": 0.021,
+     "J_B_matched_ms": 0.367
+    },
+    {
+     "ref": "ker30_wDB15_Simav-Sindirgi",
+     "lon": 28.07,
+     "lat": 39.15,
+     "J_B_same_ms5": 0.029,
+     "J_B_matched_ms": 0.122
+    },
+    {
+     "ref": "ker30_wDB15_Denizli",
+     "lon": 29.27,
+     "lat": 37.91,
+     "J_B_same_ms5": 0.017,
+     "J_B_matched_ms": 0.315
+    }
+   ],
+   "common_ZBZ_A_vs_B": [
+    {
+     "place": "(29.0E,39.2N)",
+     "lon": 29.02,
+     "lat": 39.17,
+     "n_bgA": 25,
+     "J_B_same_ms5": 0.005,
+     "J_B_matched_ms": 0.186
+    },
+    {
+     "place": "SE-Aegean",
+     "lon": 27.94,
+     "lat": 36.61,
+     "n_bgA": 500,
+     "J_B_same_ms5": 0.126,
+     "J_B_matched_ms": 0.512
+    },
+    {
+     "place": "Marmara-W",
+     "lon": 27.62,
+     "lat": 40.63,
+     "n_bgA": 111,
+     "J_B_same_ms5": 0.022,
+     "J_B_matched_ms": 0.36
+    },
+    {
+     "place": "(27.1E,38.5N)",
+     "lon": 27.09,
+     "lat": 38.53,
+     "n_bgA": 460,
+     "J_B_same_ms5": 0.111,
+     "J_B_matched_ms": 0.426
+    },
+    {
+     "place": "N-Aegean/Lesvos",
+     "lon": 26.23,
+     "lat": 39.5,
+     "n_bgA": 67,
+     "J_B_same_ms5": 0.013,
+     "J_B_matched_ms": 0.05
+    },
+    {
+     "place": "(30.5E,37.2N)",
+     "lon": 30.53,
+     "lat": 37.17,
+     "n_bgA": 36,
+     "J_B_same_ms5": 0.012,
+     "J_B_matched_ms": 0.385
+    },
+    {
+     "place": "Marmara-E",
+     "lon": 28.97,
+     "lat": 40.46,
+     "n_bgA": 57,
+     "J_B_same_ms5": 0.014,
+     "J_B_matched_ms": 0.357
+    },
+    {
+     "place": "Denizli",
+     "lon": 29.22,
+     "lat": 37.88,
+     "n_bgA": 68,
+     "J_B_same_ms5": 0.017,
+     "J_B_matched_ms": 0.312
+    }
+   ]
+  },
+  "ZBZ_M3.0_noMD_in_B": {
+   "n_A": 5406,
+   "n_bg_A": 1663,
+   "n_B": 3783,
+   "n_bg_B": 2177,
+   "mcs_used": 25,
+   "msB_matched": 7,
+   "n_zones_A": 8,
+   "n_zones_B_same": 9,
+   "n_zones_B_match": 8,
+   "ref_wDB15_vs_B": [
+    {
+     "ref": "hom30_wDB15_Denizli",
+     "lon": 29.27,
+     "lat": 37.91,
+     "J_B_same_ms5": 0.514,
+     "J_B_matched_ms": 0.528
+    },
+    {
+     "ref": "hom30_wDB15_SE-Aegean",
+     "lon": 27.58,
+     "lat": 36.79,
+     "J_B_same_ms5": 0.181,
+     "J_B_matched_ms": 0.187
+    },
+    {
+     "ref": "hom30_wDB15_Marmara-W",
+     "lon": 27.93,
+     "lat": 40.72,
+     "J_B_same_ms5": 0.289,
+     "J_B_matched_ms": 0.31
+    },
+    {
+     "ref": "ker30_wDB15_SE-Aegean",
+     "lon": 27.59,
+     "lat": 36.79,
+     "J_B_same_ms5": 0.181,
+     "J_B_matched_ms": 0.187
+    },
+    {
+     "ref": "ker30_wDB15_Marmara-W",
+     "lon": 27.93,
+     "lat": 40.72,
+     "J_B_same_ms5": 0.289,
+     "J_B_matched_ms": 0.31
+    },
+    {
+     "ref": "ker30_wDB15_Simav-Sindirgi",
+     "lon": 28.07,
+     "lat": 39.15,
+     "J_B_same_ms5": 0.067,
+     "J_B_matched_ms": 0.07
+    },
+    {
+     "ref": "ker30_wDB15_Denizli",
+     "lon": 29.27,
+     "lat": 37.91,
+     "J_B_same_ms5": 0.514,
+     "J_B_matched_ms": 0.528
+    }
+   ],
+   "common_ZBZ_A_vs_B": [
+    {
+     "place": "(29.0E,39.2N)",
+     "lon": 29.02,
+     "lat": 39.17,
+     "n_bgA": 25,
+     "J_B_same_ms5": 0.233,
+     "J_B_matched_ms": 0.318
+    },
+    {
+     "place": "SE-Aegean",
+     "lon": 27.94,
+     "lat": 36.61,
+     "n_bgA": 500,
+     "J_B_same_ms5": 0.271,
+     "J_B_matched_ms": 0.278
+    },
+    {
+     "place": "Marmara-W",
+     "lon": 27.62,
+     "lat": 40.63,
+     "n_bgA": 111,
+     "J_B_same_ms5": 0.303,
+     "J_B_matched_ms": 0.324
+    },
+    {
+     "place": "(27.1E,38.5N)",
+     "lon": 27.09,
+     "lat": 38.53,
+     "n_bgA": 460,
+     "J_B_same_ms5": 0.257,
+     "J_B_matched_ms": 0.26
+    },
+    {
+     "place": "N-Aegean/Lesvos",
+     "lon": 26.23,
+     "lat": 39.5,
+     "n_bgA": 67,
+     "J_B_same_ms5": 0.028,
+     "J_B_matched_ms": 0.029
+    },
+    {
+     "place": "(30.5E,37.2N)",
+     "lon": 30.53,
+     "lat": 37.17,
+     "n_bgA": 36,
+     "J_B_same_ms5": 0.312,
+     "J_B_matched_ms": 0.333
+    },
+    {
+     "place": "Marmara-E",
+     "lon": 28.97,
+     "lat": 40.46,
+     "n_bgA": 57,
+     "J_B_same_ms5": 0.333,
+     "J_B_matched_ms": 0.333
+    },
+    {
+     "place": "Denizli",
+     "lon": 29.22,
+     "lat": 37.88,
+     "n_bgA": 68,
+     "J_B_same_ms5": 0.5,
+     "J_B_matched_ms": 0.514
+    }
+   ]
+  },
+  "ZBZ_M3.5_shared": {
+   "n_A": 2088,
+   "n_bg_A": 672,
+   "n_B": 2305,
+   "n_bg_B": 1400,
+   "mcs_used": 25,
+   "msB_matched": 10,
+   "n_zones_A": 7,
+   "n_zones_B_same": 7,
+   "n_zones_B_match": 9,
+   "ref_wDB15_vs_B": [
+    {
+     "ref": "hom30_wDB15_Denizli",
+     "lon": 29.27,
+     "lat": 37.91,
+     "J_B_same_ms5": 0.553,
+     "J_B_matched_ms": 0.528
+    },
+    {
+     "ref": "hom30_wDB15_SE-Aegean",
+     "lon": 27.58,
+     "lat": 36.79,
+     "J_B_same_ms5": 0.368,
+     "J_B_matched_ms": 0.506
+    },
+    {
+     "ref": "hom30_wDB15_Marmara-W",
+     "lon": 27.93,
+     "lat": 40.72,
+     "J_B_same_ms5": 0.17,
+     "J_B_matched_ms": 0.143
+    },
+    {
+     "ref": "ker30_wDB15_SE-Aegean",
+     "lon": 27.59,
+     "lat": 36.79,
+     "J_B_same_ms5": 0.368,
+     "J_B_matched_ms": 0.506
+    },
+    {
+     "ref": "ker30_wDB15_Marmara-W",
+     "lon": 27.93,
+     "lat": 40.72,
+     "J_B_same_ms5": 0.17,
+     "J_B_matched_ms": 0.143
+    },
+    {
+     "ref": "ker30_wDB15_Simav-Sindirgi",
+     "lon": 28.07,
+     "lat": 39.15,
+     "J_B_same_ms5": 0.475,
+     "J_B_matched_ms": 0.5
+    },
+    {
+     "ref": "ker30_wDB15_Denizli",
+     "lon": 29.27,
+     "lat": 37.91,
+     "J_B_same_ms5": 0.553,
+     "J_B_matched_ms": 0.528
+    }
+   ],
+   "common_ZBZ_A_vs_B": [
+    {
+     "place": "(26.9E,36.6N)",
+     "lon": 26.94,
+     "lat": 36.63,
+     "n_bgA": 31,
+     "J_B_same_ms5": 0.088,
+     "J_B_matched_ms": 0.171
+    },
+    {
+     "place": "N-Aegean/Lesvos",
+     "lon": 26.2,
+     "lat": 39.48,
+     "n_bgA": 30,
+     "J_B_same_ms5": 0.375,
+     "J_B_matched_ms": 0.45
+    },
+    {
+     "place": "N-Aegean/Lesvos",
+     "lon": 26.69,
+     "lat": 38.68,
+     "n_bgA": 35,
+     "J_B_same_ms5": 0.135,
+     "J_B_matched_ms": 0.267
+    },
+    {
+     "place": "SE-Aegean",
+     "lon": 28.19,
+     "lat": 36.94,
+     "n_bgA": 73,
+     "J_B_same_ms5": 0.148,
+     "J_B_matched_ms": 0.232
+    },
+    {
+     "place": "(27.5E,36.2N)",
+     "lon": 27.54,
+     "lat": 36.18,
+     "n_bgA": 34,
+     "J_B_same_ms5": 0.079,
+     "J_B_matched_ms": 0.259
+    },
+    {
+     "place": "(28.7E,36.5N)",
+     "lon": 28.74,
+     "lat": 36.48,
+     "n_bgA": 26,
+     "J_B_same_ms5": 0.036,
+     "J_B_matched_ms": 0.25
+    },
+    {
+     "place": "(27.1E,37.8N)",
+     "lon": 27.08,
+     "lat": 37.81,
+     "n_bgA": 56,
+     "J_B_same_ms5": 0.16,
+     "J_B_matched_ms": 0.385
+    }
+   ]
+  },
+  "ZBZ_M4.0_shared": {
+   "n_A": 655,
+   "n_bg_A": 217,
+   "n_B": 430,
+   "n_bg_B": 272,
+   "mcs_used": 10,
+   "msB_matched": 6,
+   "n_zones_A": 0,
+   "n_zones_B_same": 1,
+   "n_zones_B_match": 0,
+   "ref_wDB15_vs_B": [
+    {
+     "ref": "hom30_wDB15_Denizli",
+     "lon": 29.27,
+     "lat": 37.91,
+     "J_B_same_ms5": 0.0,
+     "J_B_matched_ms": 0.0
+    },
+    {
+     "ref": "hom30_wDB15_SE-Aegean",
+     "lon": 27.58,
+     "lat": 36.79,
+     "J_B_same_ms5": 0.045,
+     "J_B_matched_ms": 0.0
+    },
+    {
+     "ref": "hom30_wDB15_Marmara-W",
+     "lon": 27.93,
+     "lat": 40.72,
+     "J_B_same_ms5": 0.0,
+     "J_B_matched_ms": 0.0
+    },
+    {
+     "ref": "ker30_wDB15_SE-Aegean",
+     "lon": 27.59,
+     "lat": 36.79,
+     "J_B_same_ms5": 0.045,
+     "J_B_matched_ms": 0.0
+    },
+    {
+     "ref": "ker30_wDB15_Marmara-W",
+     "lon": 27.93,
+     "lat": 40.72,
+     "J_B_same_ms5": 0.0,
+     "J_B_matched_ms": 0.0
+    },
+    {
+     "ref": "ker30_wDB15_Simav-Sindirgi",
+     "lon": 28.07,
+     "lat": 39.15,
+     "J_B_same_ms5": 0.0,
+     "J_B_matched_ms": 0.0
+    },
+    {
+     "ref": "ker30_wDB15_Denizli",
+     "lon": 29.27,
+     "lat": 37.91,
+     "J_B_same_ms5": 0.0,
+     "J_B_matched_ms": 0.0
+    }
+   ],
+   "common_ZBZ_A_vs_B": []
+  }
+ },
+ "common_ETAS_M3.5": {
+  "n_target_A": 2049,
+  "exp_bg_A": 479.8,
+  "n_target_B": 2179,
+  "exp_bg_B": 595.8,
+  "comparisons": {
+   "eps_15": {
+    "n_zA35": 12,
+    "n_zB35": 11,
+    "A35_vs_B35": [
+     {
+      "place": "(28.7E,36.5N)",
+      "lon": 28.73,
+      "lat": 36.46,
+      "n": 47,
+      "exp_bg": 12.3,
+      "J_B_ETAS35": 0.25
+     },
+     {
+      "place": "(26.9E,37.8N)",
+      "lon": 26.95,
+      "lat": 37.84,
+      "n": 209,
+      "exp_bg": 22.7,
+      "J_B_ETAS35": 0.387
+     },
+     {
+      "place": "SE-Aegean",
+      "lon": 28.4,
+      "lat": 36.99,
+      "n": 78,
+      "exp_bg": 35.2,
+      "J_B_ETAS35": 0.351
+     },
+     {
+      "place": "SE-Aegean",
+      "lon": 27.05,
+      "lat": 36.46,
+      "n": 76,
+      "exp_bg": 16.6,
+      "J_B_ETAS35": 0.412
+     },
+     {
+      "place": "N-Aegean/Lesvos",
+      "lon": 26.19,
+      "lat": 39.48,
+      "n": 122,
+      "exp_bg": 12.0,
+      "J_B_ETAS35": 0.533
+     },
+     {
+      "place": "(27.6E,36.2N)",
+      "lon": 27.56,
+      "lat": 36.17,
+      "n": 29,
+      "exp_bg": 22.6,
+      "J_B_ETAS35": 0.269
+     },
+     {
+      "place": "N-Aegean/Lesvos",
+      "lon": 26.5,
+      "lat": 38.72,
+      "n": 68,
+      "exp_bg": 16.9,
+      "J_B_ETAS35": 0.318
+     },
+     {
+      "place": "Simav-Sindirgi",
+      "lon": 27.83,
+      "lat": 39.02,
+      "n": 118,
+      "exp_bg": 6.0,
+      "J_B_ETAS35": 0.0
+     },
+     {
+      "place": "Simav-Sindirgi",
+      "lon": 27.99,
+      "lat": 39.27,
+      "n": 79,
+      "exp_bg": 12.3,
+      "J_B_ETAS35": 0.0
+     },
+     {
+      "place": "Denizli",
+      "lon": 29.29,
+      "lat": 37.86,
+      "n": 25,
+      "exp_bg": 11.0,
+      "J_B_ETAS35": 0.0
+     },
+     {
+      "place": "Marmara-W",
+      "lon": 28.24,
+      "lat": 40.84,
+      "n": 55,
+      "exp_bg": 6.3,
+      "J_B_ETAS35": 0.0
+     },
+     {
+      "place": "SE-Aegean",
+      "lon": 27.63,
+      "lat": 36.93,
+      "n": 86,
+      "exp_bg": 3.4,
+      "J_B_ETAS35": 0.273
+     }
+    ],
+    "orig_vs_B35": [
+     {
+      "ref": "hom30_wDB15_Denizli",
+      "J_B_ETAS35": 0.0
+     },
+     {
+      "ref": "hom30_wDB15_SE-Aegean",
+      "J_B_ETAS35": 0.167
+     },
+     {
+      "ref": "ker30_wDB15_SE-Aegean",
+      "J_B_ETAS35": 0.167
+     },
+     {
+      "ref": "ker30_wDB15_Simav-Sindirgi",
+      "J_B_ETAS35": 0.0
+     },
+     {
+      "ref": "ker30_wDB15_Denizli",
+      "J_B_ETAS35": 0.0
+     }
+    ]
+   },
+   "eps_20": {
+    "n_zA35": 9,
+    "n_zB35": 10,
+    "A35_vs_B35": [
+     {
+      "place": "SE-Aegean",
+      "lon": 28.03,
+      "lat": 36.75,
+      "n": 351,
+      "exp_bg": 117.6,
+      "J_B_ETAS35": 0.331
+     },
+     {
+      "place": "Denizli",
+      "lon": 29.36,
+      "lat": 37.86,
+      "n": 48,
+      "exp_bg": 17.9,
+      "J_B_ETAS35": 0.478
+     },
+     {
+      "place": "Simav-Sindirgi",
+      "lon": 28.06,
+      "lat": 39.14,
+      "n": 474,
+      "exp_bg": 27.4,
+      "J_B_ETAS35": 0.558
+     },
+     {
+      "place": "Marmara-E",
+      "lon": 28.98,
+      "lat": 40.49,
+      "n": 37,
+      "exp_bg": 20.7,
+      "J_B_ETAS35": 0.0
+     },
+     {
+      "place": "(27.0E,37.9N)",
+      "lon": 26.96,
+      "lat": 37.85,
+      "n": 232,
+      "exp_bg": 30.9,
+      "J_B_ETAS35": 0.295
+     },
+     {
+      "place": "SE-Aegean",
+      "lon": 27.1,
+      "lat": 36.47,
+      "n": 194,
+      "exp_bg": 27.2,
+      "J_B_ETAS35": 0.132
+     },
+     {
+      "place": "N-Aegean/Lesvos",
+      "lon": 26.19,
+      "lat": 39.49,
+      "n": 131,
+      "exp_bg": 14.3,
+      "J_B_ETAS35": 0.478
+     },
+     {
+      "place": "N-Aegean/Lesvos",
+      "lon": 26.37,
+      "lat": 38.82,
+      "n": 151,
+      "exp_bg": 30.1,
+      "J_B_ETAS35": 0.403
+     },
+     {
+      "place": "Marmara-W",
+      "lon": 28.22,
+      "lat": 40.84,
+      "n": 63,
+      "exp_bg": 9.3,
+      "J_B_ETAS35": 0.1
+     }
+    ],
+    "orig_vs_B35": [
+     {
+      "ref": "hom30_wDB20_SE-Aegean",
+      "J_B_ETAS35": 0.547
+     },
+     {
+      "ref": "hom30_wDB20_Denizli",
+      "J_B_ETAS35": 0.311
+     },
+     {
+      "ref": "ker30_wDB20_SE-Aegean",
+      "J_B_ETAS35": 0.552
+     },
+     {
+      "ref": "ker30_wDB20_Denizli",
+      "J_B_ETAS35": 0.311
+     }
+    ]
+   }
+  }
+ },
+ "AFAD_single_agency_split": {
+  "H1": {
+   "n_target": 2847,
+   "exp_bg": 529.8
+  },
+  "H2": {
+   "n_target": 2424,
+   "exp_bg": 2424.0
+  },
+  "ETAS_wDB": {
+   "eps_15": {
+    "n_H1": 15,
+    "n_H2": 13,
+    "H1_vs_H2": [
+     {
+      "place": "(27.5E,36.2N)",
+      "lon": 27.48,
+      "lat": 36.17,
+      "n": 40,
+      "exp_bg": 28.3,
+      "J_H2": 0.227
+     },
+     {
+      "place": "(26.9E,37.8N)",
+      "lon": 26.91,
+      "lat": 37.84,
+      "n": 403,
+      "exp_bg": 26.5,
+      "J_H2": 0.32
+     },
+     {
+      "place": "N-Aegean/Lesvos",
+      "lon": 26.29,
+      "lat": 38.88,
+      "n": 262,
+      "exp_bg": 16.7,
+      "J_H2": 0.28
+     },
+     {
+      "place": "Simav-Sindirgi",
+      "lon": 27.83,
+      "lat": 39.05,
+      "n": 294,
+      "exp_bg": 15.9,
+      "J_H2": 0.286
+     },
+     {
+      "place": "SE-Aegean",
+      "lon": 28.15,
+      "lat": 36.89,
+      "n": 33,
+      "exp_bg": 23.5,
+      "J_H2": 0.226
+     },
+     {
+      "place": "Denizli",
+      "lon": 29.23,
+      "lat": 37.9,
+      "n": 26,
+      "exp_bg": 11.2,
+      "J_H2": 0.19
+     },
+     {
+      "place": "(28.7E,36.4N)",
+      "lon": 28.66,
+      "lat": 36.41,
+      "n": 85,
+      "exp_bg": 19.3,
+      "J_H2": 0.464
+     },
+     {
+      "place": "(28.6E,37.1N)",
+      "lon": 28.61,
+      "lat": 37.1,
+      "n": 50,
+      "exp_bg": 9.9,
+      "J_H2": 0.167
+     },
+     {
+      "place": "SE-Aegean",
+      "lon": 27.11,
+      "lat": 36.44,
+      "n": 132,
+      "exp_bg": 16.4,
+      "J_H2": 0.286
+     },
+     {
+      "place": "N-Aegean/Lesvos",
+      "lon": 26.16,
+      "lat": 39.53,
+      "n": 234,
+      "exp_bg": 8.7,
+      "J_H2": 0.526
+     },
+     {
+      "place": "N-Aegean/Lesvos",
+      "lon": 26.68,
+      "lat": 38.33,
+      "n": 31,
+      "exp_bg": 12.6,
+      "J_H2": 0.057
+     },
+     {
+      "place": "SE-Aegean",
+      "lon": 27.5,
+      "lat": 36.93,
+      "n": 238,
+      "exp_bg": 10.4,
+      "J_H2": 0.034
+     },
+     {
+      "place": "Marmara-W",
+      "lon": 28.21,
+      "lat": 40.84,
+      "n": 45,
+      "exp_bg": 9.0,
+      "J_H2": 0.333
+     },
+     {
+      "place": "SE-Aegean",
+      "lon": 27.67,
+      "lat": 36.93,
+      "n": 90,
+      "exp_bg": 3.8,
+      "J_H2": 0.12
+     },
+     {
+      "place": "(27.6E,38.6N)",
+      "lon": 27.55,
+      "lat": 38.62,
+      "n": 40,
+      "exp_bg": 6.4,
+      "J_H2": 0.0
+     }
+    ],
+    "H2_zones": [
+     {
+      "place": "SE-Aegean",
+      "lon": 27.16,
+      "lat": 36.38,
+      "n": 245,
+      "exp_bg": 245.0
+     },
+     {
+      "place": "N-Aegean/Lesvos",
+      "lon": 26.08,
+      "lat": 38.94,
+      "n": 47,
+      "exp_bg": 47.0
+     },
+     {
+      "place": "(27.1E,38.0N)",
+      "lon": 27.14,
+      "lat": 37.99,
+      "n": 179,
+      "exp_bg": 179.0
+     },
+     {
+      "place": "SE-Aegean",
+      "lon": 28.34,
+      "lat": 36.97,
+      "n": 137,
+      "exp_bg": 137.0
+     },
+     {
+      "place": "Marmara-W",
+      "lon": 28.12,
+      "lat": 40.79,
+      "n": 134,
+      "exp_bg": 134.0
+     },
+     {
+      "place": "(28.7E,36.4N)",
+      "lon": 28.68,
+      "lat": 36.39,
+      "n": 34,
+      "exp_bg": 34.0
+     },
+     {
+      "place": "N-Aegean/Lesvos",
+      "lon": 26.8,
+      "lat": 38.77,
+      "n": 53,
+      "exp_bg": 53.0
+     },
+     {
+      "place": "Simav-Sindirgi",
+      "lon": 28.17,
+      "lat": 39.2,
+      "n": 875,
+      "exp_bg": 875.0
+     },
+     {
+      "place": "Denizli",
+      "lon": 29.34,
+      "lat": 37.84,
+      "n": 31,
+      "exp_bg": 31.0
+     },
+     {
+      "place": "Marmara-E",
+      "lon": 28.96,
+      "lat": 40.46,
+      "n": 53,
+      "exp_bg": 53.0
+     },
+     {
+      "place": "N-Aegean/Lesvos",
+      "lon": 26.27,
+      "lat": 39.41,
+      "n": 88,
+      "exp_bg": 88.0
+     },
+     {
+      "place": "Denizli",
+      "lon": 28.94,
+      "lat": 38.06,
+      "n": 46,
+      "exp_bg": 46.0
+     },
+     {
+      "place": "(29.0E,39.2N)",
+      "lon": 28.98,
+      "lat": 39.23,
+      "n": 132,
+      "exp_bg": 132.0
+     }
+    ]
+   },
+   "eps_20": {
+    "n_H1": 9,
+    "n_H2": 11,
+    "H1_vs_H2": [
+     {
+      "place": "(28.7E,36.4N)",
+      "lon": 28.67,
+      "lat": 36.4,
+      "n": 112,
+      "exp_bg": 42.1,
+      "J_H2": 0.164
+     },
+     {
+      "place": "SE-Aegean",
+      "lon": 27.59,
+      "lat": 36.81,
+      "n": 676,
+      "exp_bg": 111.5,
+      "J_H2": 0.245
+     },
+     {
+      "place": "Denizli",
+      "lon": 29.47,
+      "lat": 37.86,
+      "n": 67,
+      "exp_bg": 15.5,
+      "J_H2": 0.265
+     },
+     {
+      "place": "Simav-Sindirgi",
+      "lon": 27.81,
+      "lat": 38.96,
+      "n": 450,
+      "exp_bg": 37.2,
+      "J_H2": 0.311
+     },
+     {
+      "place": "(26.7E,38.3N)",
+      "lon": 26.68,
+      "lat": 38.27,
+      "n": 759,
+      "exp_bg": 75.6,
+      "J_H2": 0.267
+     },
+     {
+      "place": "Marmara-W",
+      "lon": 27.99,
+      "lat": 40.8,
+      "n": 67,
+      "exp_bg": 22.7,
+      "J_H2": 0.425
+     },
+     {
+      "place": "(27.2E,40.3N)",
+      "lon": 27.18,
+      "lat": 40.33,
+      "n": 28,
+      "exp_bg": 15.3,
+      "J_H2": 0.133
+     },
+     {
+      "place": "N-Aegean/Lesvos",
+      "lon": 26.17,
+      "lat": 39.53,
+      "n": 243,
+      "exp_bg": 10.5,
+      "J_H2": 0.545
+     },
+     {
+      "place": "Marmara-E",
+      "lon": 29.0,
+      "lat": 40.48,
+      "n": 31,
+      "exp_bg": 15.0,
+      "J_H2": 0.286
+     }
+    ],
+    "H2_zones": [
+     {
+      "place": "SE-Aegean",
+      "lon": 27.08,
+      "lat": 36.41,
+      "n": 275,
+      "exp_bg": 275.0
+     },
+     {
+      "place": "N-Aegean/Lesvos",
+      "lon": 26.49,
+      "lat": 38.82,
+      "n": 108,
+      "exp_bg": 108.0
+     },
+     {
+      "place": "(27.1E,38.0N)",
+      "lon": 27.08,
+      "lat": 37.98,
+      "n": 200,
+      "exp_bg": 200.0
+     },
+     {
+      "place": "SE-Aegean",
+      "lon": 28.42,
+      "lat": 36.78,
+      "n": 197,
+      "exp_bg": 197.0
+     },
+     {
+      "place": "Marmara-W",
+      "lon": 28.02,
+      "lat": 40.73,
+      "n": 158,
+      "exp_bg": 158.0
+     },
+     {
+      "place": "Simav-Sindirgi",
+      "lon": 28.16,
+      "lat": 39.2,
+      "n": 898,
+      "exp_bg": 898.0
+     },
+     {
+      "place": "Denizli",
+      "lon": 29.12,
+      "lat": 37.96,
+      "n": 81,
+      "exp_bg": 81.0
+     },
+     {
+      "place": "Marmara-E",
+      "lon": 28.95,
+      "lat": 40.46,
+      "n": 56,
+      "exp_bg": 56.0
+     },
+     {
+      "place": "N-Aegean/Lesvos",
+      "lon": 26.27,
+      "lat": 39.42,
+      "n": 89,
+      "exp_bg": 89.0
+     },
+     {
+      "place": "(28.7E,39.9N)",
+      "lon": 28.7,
+      "lat": 39.85,
+      "n": 26,
+      "exp_bg": 26.0
+     },
+     {
+      "place": "(29.0E,39.2N)",
+      "lon": 28.98,
+      "lat": 39.23,
+      "n": 133,
+      "exp_bg": 133.0
+     }
+    ]
+   }
+  },
+  "ZBZ_DB": {
+   "n_bg_H1": 1109,
+   "n_bg_H2": 787,
+   "n_z_H2": 8,
+   "H1_vs_H2": [
+    {
+     "place": "Simav-Sindirgi",
+     "n": 137,
+     "J_H2": 0.029
+    },
+    {
+     "place": "SE-Aegean",
+     "n": 203,
+     "J_H2": 0.151
+    },
+    {
+     "place": "(28.7E,36.4N)",
+     "n": 61,
+     "J_H2": 0.414
+    },
+    {
+     "place": "(28.7E,37.1N)",
+     "n": 36,
+     "J_H2": 0.196
+    },
+    {
+     "place": "N-Aegean/Lesvos",
+     "n": 208,
+     "J_H2": 0.161
+    },
+    {
+     "place": "Denizli",
+     "n": 31,
+     "J_H2": 0.0
+    },
+    {
+     "place": "N-Aegean/Lesvos",
+     "n": 65,
+     "J_H2": 0.556
+    }
+   ]
+  }
+ },
+ "runtime_s": 468
+}

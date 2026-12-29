@@ -1,0 +1,18 @@
+{
+ "gnss_naive_MWU_p": 2.2671605539032455e-06,
+ "obs_median_in": 57.39,
+ "obs_median_out": 56.0,
+ "obs_diff_med": 1.39,
+ "obs_diff_mean": 0.42,
+ "spatial_rot_trans_p_med": 0.5045,
+ "spatial_rot_trans_p_mean": 0.5355,
+ "spatial_block50km_n_blocks": 111,
+ "spatial_block50km_n_in": 22,
+ "spatial_block50km_obs_diff": 9.1,
+ "spatial_block50km_p": 0.2338,
+ "cz_cols": [
+  "P_bg_hom30",
+  "P_bg_ker30"
+ ],
+ "constructive_geology": []
+}

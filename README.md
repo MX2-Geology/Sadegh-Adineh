@@ -90,7 +90,7 @@ These scripts reproduce the extra analyses added during the major revision. They
 | `code/revision/rev_r1_m2_spatial_gnss.py` | Spatial GNSS permutation tests (rotation–translation and 50 km blocks) |
 | `code/revision/rev_r2_geol_constructive.py` | GCMT, GNSS and GEM fault summaries for the constructive zones |
 | `code/revision/rev_r2_oracle_and_duration.py` | Consistent oracle support criterion on the 36 synthetic catalogues, and catalogue-duration sensitivity (T = 10, 20, 40 yr) |
-| `code/revision/rev_r2_duration_fast.py` | Faster duration-sensitivity run; needs `libnnzbz.so` (`NNZBZ_LIB`, or the library next to the script). Prefer `rev_r2_oracle_and_duration.py` if the library is not available |
+| `code/revision/rev_r2_duration_fast.py` | Faster duration-sensitivity run; loads `code/revision/libnnzbz.so`, built from `code/revision/nnzbz.c` |
 | `code/revision/rev_r2_duration_scaled.py` | Duration sensitivity with rate-scaled versus fixed MinPts |
 | `code/revision/rev_fig02.py` | Revised Fig. 2 with legends that distinguish clustered events from noise |
 | `code/revision/rev_figs_part1.py` | Revised Fig. 2, Fig. S3 (thinning controls) and Fig. S4 (stability covariates) |
@@ -104,6 +104,9 @@ python code/revision/rev_r1_4_validation.py
 python code/revision/rev_r1_m2_spatial_gnss.py
 python code/revision/rev_r2_geol_constructive.py
 python code/revision/rev_r2_oracle_and_duration.py
+# Optional faster duration run; build the nearest-neighbour helper first
+( cd code/revision && gcc -O3 -shared -fPIC nnzbz.c -o libnnzbz.so -lm )
+python code/revision/rev_r2_duration_fast.py
 python code/revision/rev_r2_duration_scaled.py
 python code/revision/rev_fig02.py
 python code/revision/rev_figs_part1.py
@@ -119,7 +122,7 @@ python code/revision/rev_fig08_and_figS5.py
 | Path | Contents |
 |---|---|
 | `code/` | Pipeline scripts (numbered in run order), shared modules (`common.py`, `clustering.py`, `decluster.py`, `rough_dbscan.py`, `wa3.py`, `figbase.py`), figure scripts, numbers check, download scripts (`get_inputs.py`, `get_external.sh`, `dl.sh`, `dl2.sh`) |
-| `code/revision/` | Scripts for the 2026 major-revision analyses (see Revision analyses) |
+| `code/revision/` | Scripts for the 2026 major-revision analyses, and `nnzbz.c` for the compiled nearest-neighbour helper (see Revision analyses) |
 | `code/tests/` | Unit tests (ε rule, Mc (MAXC, MBS) and b estimation, pruning, declustering, DBSCAN/HDBSCAN, Rough-DBSCAN, grid comparison, projection) |
 | `configs/run_config.json` | All parameters and command lines of the runs (documentation only; the values are set in the code) |
 | `run_all.sh` | Runs the full pipeline |

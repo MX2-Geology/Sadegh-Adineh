@@ -17,6 +17,7 @@ data/raw/gcmt/
 .DS_Store
 Thumbs.db
 desktop.ini
+libnnzbz.so
 
 # Third-party input data that are not redistributed (see README, 'Obtaining the input data')
 data/w_anatolia/

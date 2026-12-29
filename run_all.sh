@@ -42,4 +42,6 @@ if [ -f ../doc/manuscript.md ]; then $P 30_check_numbers.py > ../logs/30_check_n
 #   $P revision/rev_r2_duration_scaled.py
 #   $P revision/rev_fig02.py && $P revision/rev_figs_part1.py && $P revision/rev_fig08_and_figS5.py
 #   # rev_r1_3_synth_hom_ker.py SCEN E REP  (one synthetic catalogue per call)
-#   # rev_r2_duration_fast.py needs libnnzbz.so; otherwise use rev_r2_oracle_and_duration.py
+#   # Optional faster duration run (build the helper first):
+#   #   gcc -O3 -shared -fPIC revision/nnzbz.c -o revision/libnnzbz.so -lm
+#   #   $P revision/rev_r2_duration_fast.py

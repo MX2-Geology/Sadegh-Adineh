@@ -17,14 +17,12 @@ from clustering import prune
 REV_TAB = f'{ROOT}/out/revision_tables'
 os.makedirs(REV_TAB, exist_ok=True)
 
-_LIB_CANDIDATES = [
-    os.environ.get('NNZBZ_LIB', ''),
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), 'libnnzbz.so'),
-    '/tmp/libnnzbz.so',
-]
-_LIB = next((p for p in _LIB_CANDIDATES if p and os.path.isfile(p)), None)
-if _LIB is None:
-    raise FileNotFoundError('libnnzbz.so not found; set NNZBZ_LIB, place it next to this script, or use rev_r2_oracle_and_duration.py')
+_LIB = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'libnnzbz.so')
+if not os.path.isfile(_LIB):
+    raise FileNotFoundError(
+        'libnnzbz.so not found next to this script. From code/revision run: '
+        'gcc -O3 -shared -fPIC nnzbz.c -o libnnzbz.so -lm'
+    )
 lib = ctypes.CDLL(_LIB)
 lib.nn_zbz_eta.argtypes = [
     ctypes.POINTER(ctypes.c_double), ctypes.POINTER(ctypes.c_double),
